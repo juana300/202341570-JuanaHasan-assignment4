@@ -2,11 +2,18 @@
 
 ## Project Description
 
-This project is a personal portfolio website developed for SWE 363. It was initially created in Assignment 1 and progressively enhanced in Assignments 2 and 3.
+This project is a personal portfolio website developed for SWE 363. It was initially created in Assignment 1 and progressively enhanced in Assignments 2, 3 and 4.
 
 The website introduces my background, interests, and projects while demonstrating front-end web development skills using HTML, CSS, and JavaScript.
 
-Assignment 3 focuses on advanced functionality, including external API integration, complex JavaScript logic, state management, and performance considerations.
+Assignment 4 is the final stage of the project, focusing on final improvements, testing, deployment, and demo presentation of the completed portfolio website.
+
+# Live Website
+
+The portfolio is publicly available through GitHub Pages:
+
+ https://juana300.github.io/202341570-JuanaHasan-assignment4/
+
 
 ## Features
 
@@ -60,22 +67,30 @@ Assignment 3 focuses on advanced functionality, including external API integrati
 
 ## Project Structure
 
-    id-name-assignment3/
-    ├── README.md
-    ├── index.html
-    ├── css/
-    │   └── styles.css
-    ├── js/
-    │   └── script.js
-    ├── assets/
-    │   └── images/
-    │       ├── project1.png
-    │       └── project2.png
-    └── docs/
-        ├── ai-usage-report.md
-        └── technical-documentation.md
+id-name-assignment4/
+├── README.md
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── script.js
+├── assets/
+│   └── images/
+├── docs/
+│   ├── ai-usage-report.md
+│   └── technical-documentation.md
+├── presentation/
+│   ├── slides.pdf
+│   └── demo-video.mp4
+└── .gitignore
 
 ## How to Run
+
+### Online
+
+Open the live website using the GitHub Pages link provided above.
+
+### Locally
 
 1. Clone or download the GitHub repository.
 2. Open the project folder in Visual Studio Code.
@@ -105,6 +120,19 @@ GitHub repository information is fetched once per page load and reused for searc
 The project also uses a small number of images and reusable JavaScript functions to maintain efficiency.
 
 Google Chrome Lighthouse was used to evaluate the website's performance in mobile view and desktop view.
+
+## Deployment
+
+The website was deployed using GitHub Pages to make the portfolio publicly accessible.
+
+## Presentation and Demo
+
+The presentation/ folder contains the following:
+
+- Presentation Slides: Provides an overview of the project, its development across the four assignments, technical architecture
+, outcomes, and final results.
+
+- Demo Video: Demonstrates the presentation and the portfolio website and its functionalities.
 
 ## Documentation
 
