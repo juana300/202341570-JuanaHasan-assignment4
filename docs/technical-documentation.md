@@ -2,9 +2,9 @@
 
 ## 1. Introduction
 
-This document describes the technical implementation of my personal portfolio website for SWE 363 Assignment 3. The project builds on the portfolio developed in Assignments 1 and 2 by adding advanced JavaScript functionality, external API integration, and improved state management.
+This document describes the technical implementation of my personal portfolio website for SWE 363 Assignment 4. The project was developed throughout Assignments 1, 2, 3, and 4.
 
-The main goal of this assignment was to make the portfolio more dynamic and interactive while maintaining the existing design and functionality.
+The main goal of Assignment 4 was to finalize, test, and deploy the portfolio while maintaining the existing design and functionality.
 
 The new features include:
 
@@ -115,9 +115,15 @@ I reviewed the responsive layout and corrected an issue where GitHub repositorie
 
 The application includes handling for API failures, loading states, and empty search results.
 
-## 7. Conclusion
+## 7. Deployment
 
-Assignment 3 helped me improve my understanding of API integration, asynchronous JavaScript, complex logic, and state management.
+I deployed the final portfolio website using GitHub Pages to make it publicly accessible.
+
+https://juana300.github.io/202341570-JuanaHasan-assignment4/
+
+## 8. Conclusion
+
+The four assignments helped me improve my understanding of API integration, asynchronous JavaScript, complex logic, and state management.
 
 I learned how to fetch and display external data, combine searching, filtering, and sorting, and save user preferences using `localStorage`.
 
