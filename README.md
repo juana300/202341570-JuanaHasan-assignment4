@@ -1,4 +1,4 @@
-# Personal Portfolio Website – Assignment 3
+# Personal Portfolio Website – Assignment 4
 
 ## Project Description
 
@@ -67,6 +67,7 @@ The portfolio is publicly available through GitHub Pages:
 
 ## Project Structure
 
+```text
 id-name-assignment4/
 ├── README.md
 ├── index.html
@@ -79,10 +80,10 @@ id-name-assignment4/
 ├── docs/
 │   ├── ai-usage-report.md
 │   └── technical-documentation.md
-├── presentation/
-│   ├── slides.pdf
-│   └── demo-video.mp4
-└── .gitignore
+└── presentation/
+    ├── slides.pdf
+    └── demo-video.mp4
+```
 
 ## How to Run
 
